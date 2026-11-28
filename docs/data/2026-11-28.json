@@ -2,6 +2,15 @@
     "date": "2026-11-28",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "A_cliHNVU7U",
+            "title": "伊勢崎オートレース中継 2026年11月28日 オートレースふなばし PRESENTS 黒潮杯　3日目",
+            "url": "https://www.youtube.com/watch?v=A_cliHNVU7U",
+            "categories": [],
+            "publishedAt": "2026-11-28T21:18:34+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039047",

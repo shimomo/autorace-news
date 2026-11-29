@@ -2,6 +2,49 @@
     "date": "2026-11-29",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "MAaDG0G3rKM",
+            "title": "圧倒的強さを見せつけて通算1100勝！青山周平 #オートレース #autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=MAaDG0G3rKM",
+            "categories": [],
+            "publishedAt": "2026-11-29T22:05:30+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039048",
+            "title": "青山周平選手（伊勢崎：31期）が自身10度目となる10連勝を達成しました！[11月29日現在]",
+            "url": "https://autorace.jp/news/2026/11/29/039048/",
+            "categories": [
+                "ニュース",
+                "レース情報"
+            ],
+            "publishedAt": "2026-11-29T22:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "tc5DtGx2caU",
+            "title": "伊勢崎オートレース中継 2026年11月29日 オートレースふなばし PRESENTS 黒潮杯　最終日",
+            "url": "https://www.youtube.com/watch?v=tc5DtGx2caU",
+            "categories": [],
+            "publishedAt": "2026-11-29T21:25:25+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039049",
+            "title": "2026年11月29日 飯塚ミッドナイト 整備情報",
+            "url": "https://autorace.jp/news/2026/11/29/039049/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-11-29T19:48:17+09:00"
+        },
+        {
             "source": "sanyo",
             "sourceName": "山陽オート",
             "id": "4314",

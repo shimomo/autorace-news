@@ -2,6 +2,140 @@
     "date": "2026-12-01",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "o-dY25fH0eQ",
+            "title": "川口オートレース中継 2026年12月1日 テレ玉・WINTICKETpresents　川口ナイトレース　2日目",
+            "url": "https://www.youtube.com/watch?v=o-dY25fH0eQ",
+            "categories": [],
+            "publishedAt": "2026-12-01T22:21:05+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "13910",
+            "title": "「ラ・ピスタ新橋presents スーパースターフェスタ2026」特設サイトのご案内",
+            "url": "https://www.kawaguchiauto.jp/news/20261201/",
+            "categories": [],
+            "publishedAt": "2026-12-01T21:19:38+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039058",
+            "title": "【日刊提供】「エンジン良くなっている」ファンの期待背負って岡部聡が初日メイン挑む／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/01/039058/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-01T20:30:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039057",
+            "title": "【日刊提供】最年長80歳の鈴木章夫が初日2Rに登場「先行できれば、いいところある」／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/01/039057/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-01T20:30:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039056",
+            "title": "【日刊提供】「足周りの対策を」地元のインファイター新井淳は亡き戦友の分まで奮闘／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/01/039056/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-01T20:30:01+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002071",
+            "title": "【オートレース】業界最年長80歳の鈴木章夫「いつも通りの生活」で走り続ける／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612010002071.html",
+            "categories": [],
+            "publishedAt": "2026-12-01T19:54:46+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002083",
+            "title": "【オートレース】SG5冠の岡部聡　ファンの期待を励みに衰えぬ技術を披露／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612010002083.html",
+            "categories": [],
+            "publishedAt": "2026-12-01T19:54:20+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002064",
+            "title": "【オートレース】新井淳は亡き同期と先輩の分まで奮闘　開幕戦で見せ場作る／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612010002064.html",
+            "categories": [],
+            "publishedAt": "2026-12-01T19:48:11+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "CjIIyhtYnHc",
+            "title": "【開幕直前】12.2開幕!!GⅡレジェンドカップ 熟練の技と誇りが火花を散らす！ #オートレース #autorace #伊勢崎オート #motorsport #shorts",
+            "url": "https://www.youtube.com/watch?v=CjIIyhtYnHc",
+            "categories": [],
+            "publishedAt": "2026-12-01T19:00:19+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Z18pykExRLw",
+            "title": "【公式ファンクラブ】AUTORACE COLLECTION",
+            "url": "https://www.youtube.com/watch?v=Z18pykExRLw",
+            "categories": [],
+            "publishedAt": "2026-12-01T18:00:30+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "m_Ka4LUHr3I",
+            "title": "山陽オートレース中継 2026年12月1日 レノファ山口FCカップ　最終日",
+            "url": "https://www.youtube.com/watch?v=m_Ka4LUHr3I",
+            "categories": [],
+            "publishedAt": "2026-12-01T16:48:52+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4547",
+            "title": "１２月１日　応援メッセージ📣",
+            "url": "https://sanyoauto.jp/topics/message/202612014547.html",
+            "categories": [
+                "応援メッセージ"
+            ],
+            "publishedAt": "2026-12-01T15:50:48+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039032",
+            "title": "2027年度 ＳＧ＆特別ＧⅠプレミアムカップの開催日程が決まりました！",
+            "url": "https://autorace.jp/news/2026/12/01/039032/",
+            "categories": [
+                "ニュース",
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-01T13:05:00+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039050",

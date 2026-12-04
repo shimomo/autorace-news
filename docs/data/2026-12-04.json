@@ -2,6 +2,67 @@
     "date": "2026-12-04",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039075",
+            "title": "【日刊提供】角南一如が微調整して準決勝戦巻き返しへ／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/04/039075/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-04T19:50:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039074",
+            "title": "【日刊提供】地元の西原智昭が準々決勝戦を1着でクリア／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/04/039074/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-04T19:50:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039073",
+            "title": "【日刊提供】好スタートから篠崎実が容赦のないイン差しで勝利／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/04/039073/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-04T19:50:01+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039072",
+            "title": "2026年12月4日 浜松ミッドナイトin飯塚 整備情報",
+            "url": "https://autorace.jp/news/2026/12/04/039072/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-04T19:18:25+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Ev7YyCmu2lA",
+            "title": "篠原睦！百戦錬磨の速攻力 序盤で勝負あり！#オートレース #autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=Ev7YyCmu2lA",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:00:27+09:00"
+        },
+        {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
             "id": "202612040001300",

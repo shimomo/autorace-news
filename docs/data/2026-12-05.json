@@ -2,6 +2,112 @@
     "date": "2026-12-05",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039079",
+            "title": "【日刊提供】「全くタイヤ跳ねない」クランク交換奏功の桝崎陽介が優出一番乗り／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/05/039079/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-05T19:20:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039078",
+            "title": "【日刊提供】連勝の谷川一貴は最終日雨予報も「苦手だけど以前より悪くない」／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/05/039078/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-05T19:20:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039077",
+            "title": "【日刊提供】4日目で初勝利の若井友和「試走タイムを見て」最終日も全力投球／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/05/039077/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-05T19:20:01+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "_-jqle7om4I",
+            "title": "レジェンドカップ優出1番乗り！桝崎陽介 人気の後続をテクニックで抑え込む！！#オートレース #autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=_-jqle7om4I",
+            "categories": [],
+            "publishedAt": "2026-12-05T19:00:11+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612050001207",
+            "title": "【オート】谷川一貴が連勝「エンジンもタイヤも３日目のまま　特に調整の予定はない」伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612050001207.html",
+            "categories": [],
+            "publishedAt": "2026-12-05T18:04:35+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612050001199",
+            "title": "【オート】若井友和が4日目にお待たせの初勝利　最終日も連勝締めへ全力／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612050001199.html",
+            "categories": [],
+            "publishedAt": "2026-12-05T17:56:20+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039076",
+            "title": "2026年12月5日 浜松ミッドナイトin飯塚 整備情報",
+            "url": "https://autorace.jp/news/2026/12/05/039076/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-05T17:44:49+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612050001222",
+            "title": "【オート】足周りを改善した桝崎陽介が優出一番乗り「全くタイヤが跳ねなかった」／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612050001222.html",
+            "categories": [],
+            "publishedAt": "2026-12-05T17:40:57+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "7J8sjqj19pI",
+            "title": "伊勢崎オートレース中継 2026年12月5日 サンケイスポーツ杯ＧⅡレジェンドカップ　4日目",
+            "url": "https://www.youtube.com/watch?v=7J8sjqj19pI",
+            "categories": [],
+            "publishedAt": "2026-12-05T17:26:21+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "WHpTL9MYLCI",
+            "title": "【GⅡ準決勝戦/ダイジェスト】GⅡ#レジェンドカップ (伊勢崎)｜優出インタビュー映像あり（2026.12.5） #オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=WHpTL9MYLCI",
+            "categories": [],
+            "publishedAt": "2026-12-05T17:25:20+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "PuH3jkJAsBE",

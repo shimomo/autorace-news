@@ -2,6 +2,139 @@
     "date": "2026-12-06",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039081",
+            "title": "サンケイスポーツ杯GIIレジェンドカップの優勝戦速報をUPしました",
+            "url": "https://autorace.jp/news/2026/12/06/039081/",
+            "categories": [
+                "ニュース",
+                "ビックレース回顧",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-06T20:30:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039085",
+            "title": "【日刊提供】「いいスタート切れたけど後半は」岩崎亮一は粘って3着／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/06/039085/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-06T19:50:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039084",
+            "title": "【日刊提供】「もう少し内枠に入っていれば」大外から木村武之が終盤逆転2着／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/06/039084/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-06T19:50:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039083",
+            "title": "【日刊提供】高橋貢が圧逃劇で大会4度目V「お客さんにいいところを見せられた」／伊勢崎",
+            "url": "https://autorace.jp/news/2026/12/06/039083/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "伊勢崎"
+            ],
+            "publishedAt": "2026-12-06T19:50:01+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060001471",
+            "title": "【オートレース】高橋貢が圧勝　通算223度目Ｖ「集中できたし、いい感じだった」／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612060001471.html",
+            "categories": [],
+            "publishedAt": "2026-12-06T19:35:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060001456",
+            "title": "【オート】木村武之は大外枠を克服して２着確保「もう少し内枠に入っていれば…」／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612060001456.html",
+            "categories": [],
+            "publishedAt": "2026-12-06T19:30:08+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039082",
+            "title": "ミッドナイトオートレース（山陽・12/07～12/09）【展望】をアップしました",
+            "url": "https://autorace.jp/news/2026/12/06/039082/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-06T19:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060001438",
+            "title": "【オート】岩崎亮一は久々のG2ファイナルで３着「いいスタートが切れたけど…」／伊勢崎G2",
+            "url": "https://www.nikkansports.com/public_race/news/202612060001438.html",
+            "categories": [],
+            "publishedAt": "2026-12-06T18:56:20+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060001341",
+            "title": "【オートレース】青山周平は現在10連勝中も「連勝が続けられるほど甘い世界ではない」／川口",
+            "url": "https://www.nikkansports.com/public_race/news/202612060001341.html",
+            "categories": [],
+            "publishedAt": "2026-12-06T18:40:12+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039080",
+            "title": "2026年12月6日 浜松ミッドナイトin飯塚 整備情報",
+            "url": "https://autorace.jp/news/2026/12/06/039080/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-06T18:36:52+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "rzhktmzPlS8",
+            "title": "【速報】サンケイスポーツ杯GⅡレジェンドカップ 優勝は高橋貢！#autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=rzhktmzPlS8",
+            "categories": [],
+            "publishedAt": "2026-12-06T18:10:46+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Fu7rc5GxqxQ",
+            "title": "【優出選手・優勝者インタビュー映像あり】【GⅡ優勝戦/ダイジェスト】GⅡ#レジェンドカップ (伊勢崎)（2026.12.6）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=Fu7rc5GxqxQ",
+            "categories": [],
+            "publishedAt": "2026-12-06T18:05:38+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "sSfqEitUXJc",

@@ -4,6 +4,40 @@
         {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
+            "id": "vQsxJ2N4wgY",
+            "title": "川口オートレース中継 2026年12月7日 第５回大成ロテック杯　1日目",
+            "url": "https://www.youtube.com/watch?v=vQsxJ2N4wgY",
+            "categories": [],
+            "publishedAt": "2026-12-07T17:09:27+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4583",
+            "title": "１２月７日　ミッドナイト出場選手コメント🎤",
+            "url": "https://sanyoauto.jp/topics/midnight-comment/202612074583.html",
+            "categories": [
+                "ミッドナイトオートレース選手コメント"
+            ],
+            "publishedAt": "2026-12-07T11:09:21+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039026",
+            "title": "AUTORACE.JP投票 「重勝式キャンペーン（12月7日～12月13日）」",
+            "url": "https://autorace.jp/news/2026/12/07/039026/",
+            "categories": [
+                "キャンペーン情報",
+                "ニュース",
+                "ネット投票お知らせ",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-07T10:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
             "id": "xS7lsaCKeC0",
             "title": "シリーズ完全優勝！通算19V！別府敬剛  #オートレース #autorace #飯塚オート #motorsport #モータースポーツ #shorts",
             "url": "https://www.youtube.com/watch?v=xS7lsaCKeC0",

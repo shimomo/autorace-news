@@ -4,6 +4,39 @@
         {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
+            "id": "bq7hqjtd_mI",
+            "title": "川口オートレース中継 2026年12月8日 第５回大成ロテック杯　2日目",
+            "url": "https://www.youtube.com/watch?v=bq7hqjtd_mI",
+            "categories": [],
+            "publishedAt": "2026-12-08T17:09:22+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4600",
+            "title": "１２月８日　ミッドナイト出場選手コメント🎤",
+            "url": "https://sanyoauto.jp/topics/midnight-comment/202612084600.html",
+            "categories": [
+                "ミッドナイトオートレース選手コメント"
+            ],
+            "publishedAt": "2026-12-08T12:02:13+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039069",
+            "title": "企画レース「歴代新人王決戦」を実施します！☞12月10日（木）～飯塚市営14回1節",
+            "url": "https://autorace.jp/news/2026/12/08/039069/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "飯塚"
+            ],
+            "publishedAt": "2026-12-08T10:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
             "id": "okLN660FyM0",
             "title": "松尾亜生理が大逃げ！画面に映らないほど独走し勝利！#オートレース #autorace #山陽オート #motorsport #モータースポーツ #shorts",
             "url": "https://www.youtube.com/watch?v=okLN660FyM0",

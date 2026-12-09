@@ -2,6 +2,35 @@
     "date": "2026-12-09",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "SjAz0mc3qpM",
+            "title": "森下輝が独走展開！No.1の連勝を止めて川口初優勝！ #オートレース #autorace #川口オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=SjAz0mc3qpM",
+            "categories": [],
+            "publishedAt": "2026-12-09T19:00:32+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "13956",
+            "title": "第5回大成ロテック杯 森下 輝選手(2026/12/9)",
+            "url": "https://www.kawaguchiauto.jp/interview/20261209/",
+            "categories": [
+                "選手インタビュー"
+            ],
+            "publishedAt": "2026-12-09T18:34:17+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "wbGcuuvNdUY",
+            "title": "川口オートレース中継 2026年12月9日 第５回大成ロテック杯　最終日",
+            "url": "https://www.youtube.com/watch?v=wbGcuuvNdUY",
+            "categories": [],
+            "publishedAt": "2026-12-09T17:16:05+09:00"
+        },
+        {
             "source": "sanyo",
             "sourceName": "山陽オート",
             "id": "4600",
@@ -22,6 +51,15 @@
                 "イベント"
             ],
             "publishedAt": "2026-12-09T11:00:42+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "VuDMLGbYW-A",
+            "title": "【企画レース告知/歴代新人王決戦】12.10 飯塚オートで歴代新人王が雌雄を決する！#オートレース #autorace #飯塚オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=VuDMLGbYW-A",
+            "categories": [],
+            "publishedAt": "2026-12-09T07:00:06+09:00"
         },
         {
             "source": "youtube",

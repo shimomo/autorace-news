@@ -2,6 +2,28 @@
     "date": "2026-12-09",
     "articles": [
         {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4600",
+            "title": "１２月９日　ミッドナイト出場選手コメント🎤",
+            "url": "https://sanyoauto.jp/topics/midnight-comment/202612094600.html",
+            "categories": [
+                "ミッドナイトオートレース選手コメント"
+            ],
+            "publishedAt": "2026-12-09T11:45:13+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4491",
+            "title": "１２月１６日～１２月２０日　九州スポーツ杯ＧⅠ第６１回スピード王決定戦【イベント情報】",
+            "url": "https://sanyoauto.jp/topics/event/202612094491.html",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-09T11:00:42+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "4QN5Uu6EKmc",

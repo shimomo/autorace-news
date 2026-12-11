@@ -4,6 +4,104 @@
         {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
+            "id": "Wfx6DPtVCGQ",
+            "title": "川口オートレース中継 2026年12月11日 テレ玉presents　川口ナイトレース　2日目",
+            "url": "https://www.youtube.com/watch?v=Wfx6DPtVCGQ",
+            "categories": [],
+            "publishedAt": "2026-12-11T23:01:09+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "r7yfcq-oPf0",
+            "title": "これが26期新人王久門徹のカマシスタート！後続の追撃凌ぎ勝利#オートレース #autorace #飯塚オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=r7yfcq-oPf0",
+            "categories": [],
+            "publishedAt": "2026-12-11T19:00:31+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "13966",
+            "title": "「チャリロト」アプリサービスへの不正アクセスに伴う個人情報漏えいに関するお知らせについて",
+            "url": "https://www.kawaguchiauto.jp/news/20261211/",
+            "categories": [],
+            "publishedAt": "2026-12-11T18:06:02+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "PO9AWpYiNSA",
+            "title": "飯塚オートレース中継 2026年12月11日 ケアーサポート高栄presentsジルダカップ　2日目",
+            "url": "https://www.youtube.com/watch?v=PO9AWpYiNSA",
+            "categories": [],
+            "publishedAt": "2026-12-11T17:11:58+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039094",
+            "title": "ミッドナイトオートレース（飯塚・12/13～12/15）【展望】をアップしました",
+            "url": "https://autorace.jp/news/raceinfo/2026/12/11/039094/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "飯塚"
+            ],
+            "publishedAt": "2026-12-11T17:05:38+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039088",
+            "title": "九州スポーツ杯GI第61回スピード王決定戦 2026/12/16(水)～12/20(日)の特設サイトを公開しました。",
+            "url": "https://autorace.jp/news/2026/12/11/039088/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-11T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039089",
+            "title": "九州スポーツ杯GI第61回スピード王決定戦  展望",
+            "url": "https://autorace.jp/news/2026/12/11/039089/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-11T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039090",
+            "title": "九州スポーツ杯GI第61回スピード王決定戦  勝ち上がり",
+            "url": "https://autorace.jp/news/2026/12/11/039090/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-11T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039091",
+            "title": "九州スポーツ杯GI第61回スピード王決定戦 発売締切及び発走予定時刻表",
+            "url": "https://autorace.jp/news/2026/12/11/039091/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-11T16:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
             "id": "orGiPxKc4as",
             "title": "サイドバイサイド！最後の追い込み決める！ 信沢綾乃 #オートレース #autorace #川口オート #motorsport #モータースポーツ #shorts",
             "url": "https://www.youtube.com/watch?v=orGiPxKc4as",

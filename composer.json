@@ -11,7 +11,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "shimomo/autorace-news-collector": "^0.2"
+        "shimomo/autorace-news-collector": "^0.3"
     },
     "require-dev": {
         "laravel/pint": "^1.27",

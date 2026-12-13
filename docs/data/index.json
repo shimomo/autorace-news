@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-14",
         "2026-12-13",
         "2026-12-12",
         "2026-12-11",
@@ -206,11 +207,11 @@
         "2024-11-17",
         "2024-07-14"
     ],
-    "checkedAt": "2026-12-13T11:56:35+09:00",
+    "checkedAt": "2026-12-14T02:46:25+09:00",
     "failures": [
         {
             "source": "isesaki",
-            "message": "GET https://www.isesaki-auto.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-11T02%3A56%3A34%2B00%3A00 returned HTTP 403."
+            "message": "GET https://www.isesaki-auto.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-11T17%3A46%3A24%2B00%3A00 returned HTTP 403."
         }
     ]
 }

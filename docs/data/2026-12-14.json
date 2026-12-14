@@ -2,6 +2,46 @@
     "date": "2026-12-14",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039099",
+            "title": "九州スポーツ杯GI第61回スピード王決定戦（山陽）出場選手の変更について",
+            "url": "https://autorace.jp/news/2026/12/14/039099/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-14T14:58:58+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039027",
+            "title": "AUTORACE.JP投票 「重勝式キャンペーン（12月14日～12月20日）」",
+            "url": "https://autorace.jp/news/2026/12/14/039027/",
+            "categories": [
+                "キャンペーン情報",
+                "ニュース",
+                "ネット投票お知らせ",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-14T10:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039039",
+            "title": "【決済代行会員】年末年始の出金（振込）停止に関するお知らせ - AUTORACE.JP投票",
+            "url": "https://autorace.jp/news/voteinfo/2026/12/14/039039/",
+            "categories": [
+                "ニュース",
+                "ネット投票お知らせ",
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-14T10:00:00+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "JsXLBPB19Nc",

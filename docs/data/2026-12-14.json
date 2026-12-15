@@ -2,6 +2,37 @@
     "date": "2026-12-14",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "aGE_DUV1M-Y",
+            "title": "三つ巴の終盤戦 コースを守り抜き優出を決める！横田翔紀 #オートレース #autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=aGE_DUV1M-Y",
+            "categories": [],
+            "publishedAt": "2026-12-14T18:59:35+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039100",
+            "title": "2026年12月14日 飯塚ミッドナイト 整備情報",
+            "url": "https://autorace.jp/news/2026/12/14/039100/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-14T17:58:41+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "EI6XoDp8fy4",
+            "title": "伊勢崎オートレース中継 2026年12月14日 第50回群馬テレビ杯　2日目",
+            "url": "https://www.youtube.com/watch?v=EI6XoDp8fy4",
+            "categories": [],
+            "publishedAt": "2026-12-14T17:09:00+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039099",
@@ -40,6 +71,15 @@
                 "レース情報"
             ],
             "publishedAt": "2026-12-14T10:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "cLJ0X_dk_u0",
+            "title": "雨降りしきる中 鐘ヶ江将平は最終周回で勝負に出た！外から捲り勝利を掴む#autorace #飯塚オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=cLJ0X_dk_u0",
+            "categories": [],
+            "publishedAt": "2026-12-14T07:00:01+09:00"
         },
         {
             "source": "youtube",

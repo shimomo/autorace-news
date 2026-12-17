@@ -2,6 +2,63 @@
     "date": "2026-12-17",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "ESNJijLhxA4",
+            "title": "川口オートレース中継 2026年12月17日 テレ玉presents　川口ナイトレース　2日目",
+            "url": "https://www.youtube.com/watch?v=ESNJijLhxA4",
+            "categories": [],
+            "publishedAt": "2026-12-17T22:20:26+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "6oqB6iegpZ4",
+            "title": "森下輝が抜群のスタートで半周で先頭に！速攻劇で勝利！#オートレース #autorace #山陽オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=6oqB6iegpZ4",
+            "categories": [],
+            "publishedAt": "2026-12-17T19:00:10+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039118",
+            "title": "【日刊提供】地元の角翔太郎がスピード全開で突き進む／山陽",
+            "url": "https://autorace.jp/news/2026/12/17/039118/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-17T19:00:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039117",
+            "title": "【日刊提供】石本圭耶は得意走路で躍動／山陽",
+            "url": "https://autorace.jp/news/2026/12/17/039117/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-17T19:00:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039116",
+            "title": "【日刊提供】若手スター候補の森下輝「いい流れを作って川口に行きたい」／山陽",
+            "url": "https://autorace.jp/news/2026/12/17/039116/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-17T19:00:01+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039109",

@@ -2,6 +2,84 @@
     "date": "2026-12-17",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039109",
+            "title": "GI スピード王決定戦 得点表（2日目）",
+            "url": "https://autorace.jp/news/2026/12/17/039109/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-17T17:35:13+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4491",
+            "title": "１２月１６～２０日　九州スポーツ杯ＧⅠ第６１回スピード王決定戦【イベント情報】",
+            "url": "https://sanyoauto.jp/topics/event/202612174491.html",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-17T17:30:42+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "sMBSIJqR0qc",
+            "title": "山陽オートレース中継 2026年12月17日 九州スポーツ杯GⅠ第61回スピード王決定戦　2日目",
+            "url": "https://www.youtube.com/watch?v=sMBSIJqR0qc",
+            "categories": [],
+            "publishedAt": "2026-12-17T17:17:33+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "3KCfTlwziWA",
+            "title": "【GⅠ2日目/ダイジェスト】GⅠ第61回#スピード王決定戦 (山陽)（2026.12.17）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=3KCfTlwziWA",
+            "categories": [],
+            "publishedAt": "2026-12-17T17:11:50+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001263",
+            "title": "【オートレース】地元の角翔太郎が好気配「タイムも出ているので独走に持ち込めれば」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612170001263.html",
+            "categories": [],
+            "publishedAt": "2026-12-17T16:42:23+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001249",
+            "title": "【オートレース】得意バンクで石本圭耶が快勝「山陽はイメージがいいです」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612170001249.html",
+            "categories": [],
+            "publishedAt": "2026-12-17T16:41:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001257",
+            "title": "【オートレース】森下輝が収穫ある1着「いい流れを作って川口に行きたい」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612170001257.html",
+            "categories": [],
+            "publishedAt": "2026-12-17T16:40:28+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4657",
+            "title": "１２月１７日　応援メッセージ📣",
+            "url": "https://sanyoauto.jp/topics/message/202612174657.html",
+            "categories": [
+                "応援メッセージ"
+            ],
+            "publishedAt": "2026-12-17T16:10:15+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "ZBBCoOyiDnU",

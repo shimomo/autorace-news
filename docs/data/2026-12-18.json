@@ -2,6 +2,130 @@
     "date": "2026-12-18",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "9qGwJUfO4Eo",
+            "title": "川口オートレース中継 2026年12月18日 テレ玉presents　川口ナイトレース　3日目",
+            "url": "https://www.youtube.com/watch?v=9qGwJUfO4Eo",
+            "categories": [],
+            "publishedAt": "2026-12-18T22:19:51+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039121",
+            "title": "【日刊提供】田方秀和が弟子の青木隆浩と共に久々の勝利を挙げる／山陽",
+            "url": "https://autorace.jp/news/2026/12/18/039121/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-18T19:30:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039120",
+            "title": "【日刊提供】丹村司が3日間オール2着で準決勝戦に進出／山陽",
+            "url": "https://autorace.jp/news/2026/12/18/039120/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-18T19:30:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039119",
+            "title": "【日刊提供】スピードを生かして角南一如がシリーズ初勝利／山陽",
+            "url": "https://autorace.jp/news/2026/12/18/039119/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-18T19:30:01+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "ntQMaDn3CwI",
+            "title": "【オートレースリブランディング】英国風パブ「 #HUB川口店 」を #オートレース がジャック！オリジナル装飾店舗での特別な一カ月を見逃すな！ #AUTORACE #黒川京介 #佐藤励 #shorts",
+            "url": "https://www.youtube.com/watch?v=ntQMaDn3CwI",
+            "categories": [],
+            "publishedAt": "2026-12-18T19:00:16+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001470",
+            "title": "【オートレース】角南一如がスピード生かして準決勝戦へ「マシンの状態は悪くない」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001470.html",
+            "categories": [],
+            "publishedAt": "2026-12-18T18:23:35+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039109",
+            "title": "GI スピード王決定戦 得点表（3日目）",
+            "url": "https://autorace.jp/news/2026/12/18/039109/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-18T18:18:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001422",
+            "title": "【オートレース】田方秀和、弟子とともに１着「２人で勝てていい日になりました」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001422.html",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:57:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001439",
+            "title": "【オートレース】丹村司が３日間２着をそろえて準決勝戦進出「状態は悪くない」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001439.html",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:55:23+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "WKnj8DbMLDA",
+            "title": "山陽オートレース中継 2026年12月18日 九州スポーツ杯GⅠ第61回スピード王決定戦　3日目",
+            "url": "https://www.youtube.com/watch?v=WKnj8DbMLDA",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:20:59+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "g3KnCzZy_QA",
+            "title": "【GⅠ3日目/ダイジェスト】GⅠ第61回#スピード王決定戦 (山陽)（2026.12.18）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=g3KnCzZy_QA",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:10:21+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4679",
+            "title": "１２月１８日　応援メッセージ📣",
+            "url": "https://sanyoauto.jp/topics/message/202612184679.html",
+            "categories": [
+                "応援メッセージ"
+            ],
+            "publishedAt": "2026-12-18T16:10:11+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039040",

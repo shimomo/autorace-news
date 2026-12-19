@@ -2,6 +2,130 @@
     "date": "2026-12-19",
     "articles": [
         {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14011",
+            "title": "テレ玉presents 川口ナイトレース 早津 康介選手(2026/12/12)",
+            "url": "https://www.kawaguchiauto.jp/interview/20261219/",
+            "categories": [
+                "選手インタビュー"
+            ],
+            "publishedAt": "2026-12-19T23:12:37+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039127",
+            "title": "【日刊提供】祐定響がGI初勝利「師匠の山崎進さんと同じ日に一緒に勝てて思い出になる」／山陽",
+            "url": "https://autorace.jp/news/2026/12/19/039127/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-19T19:50:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039126",
+            "title": "【日刊提供】地元の山崎進が逃げ切り2連勝「状態はいいので」最終日に3連勝目指す／山陽",
+            "url": "https://autorace.jp/news/2026/12/19/039126/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-19T19:50:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039125",
+            "title": "【日刊提供】新井日和が好時計で優勝戦進出「8周回もつかな（笑）」女子2人目GI制覇挑む／山陽",
+            "url": "https://autorace.jp/news/2026/12/19/039125/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-19T19:50:01+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001383",
+            "title": "【オートレース】新井日和が準決を好タイムで快勝　女子２人目のG1制覇なるか／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001383.html",
+            "categories": [],
+            "publishedAt": "2026-12-19T19:08:13+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "_eDuNKEH-k8",
+            "title": "新井日和が決めた！自己ベストタイム更新でグレード優出！#オートレース #autorace #山陽オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=_eDuNKEH-k8",
+            "categories": [],
+            "publishedAt": "2026-12-19T19:00:11+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "V3XESo41HEo",
+            "title": "Road to \"SUPERSTAR\" 2026｜オートレース界最高峰の戦い「スーパースター王座決定戦」への道のり",
+            "url": "https://www.youtube.com/watch?v=V3XESo41HEo",
+            "categories": [],
+            "publishedAt": "2026-12-19T19:00:10+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001355",
+            "title": "【オートレース】祐定響がG1初勝利「師匠と同じ日に勝てたので思い出になる」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001355.html",
+            "categories": [],
+            "publishedAt": "2026-12-19T18:50:38+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001367",
+            "title": "【オートレース】山崎進が逃げ切って２連勝「エンジンの動きは良かったです」／山陽G1",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001367.html",
+            "categories": [],
+            "publishedAt": "2026-12-19T18:43:39+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4491",
+            "title": "１２月１６～２０日　九州スポーツ杯ＧⅠ第６１回スピード王決定戦【イベント情報】",
+            "url": "https://sanyoauto.jp/topics/event/202612194491.html",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-19T18:30:42+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "cGw5VvXfGZo",
+            "title": "山陽オートレース中継 2026年12月19日 九州スポーツ杯GⅠ第61回スピード王決定戦　4日目",
+            "url": "https://www.youtube.com/watch?v=cGw5VvXfGZo",
+            "categories": [],
+            "publishedAt": "2026-12-19T17:22:40+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "QT1sSoRIPVo",
+            "title": "【GⅠ準決勝戦/ダイジェスト】GⅠ第61回#スピード王決定戦 (山陽)｜優出インタビュー映像あり（2026.12.19） #オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=QT1sSoRIPVo",
+            "categories": [],
+            "publishedAt": "2026-12-19T17:20:09+09:00"
+        },
+        {
             "source": "hamamatsu",
             "sourceName": "浜松オート",
             "id": "4809",

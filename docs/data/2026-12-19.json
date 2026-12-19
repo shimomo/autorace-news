@@ -2,6 +2,26 @@
     "date": "2026-12-19",
     "articles": [
         {
+            "source": "hamamatsu",
+            "sourceName": "浜松オート",
+            "id": "4809",
+            "title": "【ファンサービスのご案内】12/27～31 川口「スーパースターフェスタ2026 SG第41回スーパースター王座決定戦」場外発売　QUOカードプレゼント",
+            "url": "https://www.hamamatsuauto.jp/newsinfo/4809",
+            "categories": [],
+            "publishedAt": "2026-12-19T16:10:35+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4700",
+            "title": "１２月１９日　応援メッセージ📣",
+            "url": "https://sanyoauto.jp/topics/message/202612194700.html",
+            "categories": [
+                "応援メッセージ"
+            ],
+            "publishedAt": "2026-12-19T16:10:33+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "d5ill9kAFh0",

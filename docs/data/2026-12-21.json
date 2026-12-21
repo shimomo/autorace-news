@@ -2,6 +2,28 @@
     "date": "2026-12-21",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "BETkOfryAw8",
+            "title": "浜松オートレース中継 2026年12月21日 オートレース南国杯　1日目",
+            "url": "https://www.youtube.com/watch?v=BETkOfryAw8",
+            "categories": [],
+            "publishedAt": "2026-12-21T16:34:56+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039135",
+            "title": "SG第40回全日本選抜オートレース出場選手決定！",
+            "url": "https://autorace.jp/news/2026/12/21/039135/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-21T13:00:00+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039028",

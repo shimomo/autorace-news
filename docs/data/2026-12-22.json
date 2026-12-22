@@ -4,6 +4,55 @@
         {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
+            "id": "KiGHl-a4u5o",
+            "title": "浜松オートレース中継 2026年12月22日 オートレース南国杯　2日目",
+            "url": "https://www.youtube.com/watch?v=KiGHl-a4u5o",
+            "categories": [],
+            "publishedAt": "2026-12-22T16:34:36+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14031",
+            "title": "【スーパースターフェスタ2026】車でご来場のお客様へ",
+            "url": "https://www.kawaguchiauto.jp/news/ssf2026-car/",
+            "categories": [],
+            "publishedAt": "2026-12-22T13:35:31+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4728",
+            "title": "（一社）全日本オートレース選手会山陽支部が山陽小野田市へのサポート寄附金（ふるさと納税）２０８万円を寄贈",
+            "url": "https://sanyoauto.jp/topics/news/202612224728.html",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-22T13:34:10+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14028",
+            "title": "【スーパースターフェスタ2026】無料お客様バス時刻表について",
+            "url": "https://www.kawaguchiauto.jp/news/ssf2026-bus/",
+            "categories": [],
+            "publishedAt": "2026-12-22T13:27:34+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4725",
+            "title": "【EXCITING LEISURE 山陽オート】12月21日放送分公開",
+            "url": "https://sanyoauto.jp/topics/news/202612224725.html",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-22T12:50:47+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
             "id": "k9LXE_FPBNg",
             "title": "SGスーパースター王座決定戦の軌跡！第1回大会優勝は桝崎 正！選ばれし8名による真の王者決定戦 #オートレース #autorace #バイク #motorsport #モータースポーツ #shorts",
             "url": "https://www.youtube.com/watch?v=k9LXE_FPBNg",

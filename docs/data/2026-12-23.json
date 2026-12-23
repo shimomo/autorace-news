@@ -2,6 +2,24 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Ro5n_yU_JNs",
+            "title": "【THE BEST BOUT】スーパースター王座決定戦 至高の激闘録！",
+            "url": "https://www.youtube.com/watch?v=Ro5n_yU_JNs",
+            "categories": [],
+            "publishedAt": "2026-12-23T19:00:37+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "8U6ASRl6K9U",
+            "title": "鈴木圭一郎が2節連続完全優勝！今年最後の浜松開催を優勝で飾る！ #オートレース #autorace #浜松オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=8U6ASRl6K9U",
+            "categories": [],
+            "publishedAt": "2026-12-23T19:00:05+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039151",

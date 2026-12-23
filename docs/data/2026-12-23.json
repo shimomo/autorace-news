@@ -2,6 +2,123 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039151",
+            "title": "2026年12月23日 飯塚ミッドナイト 整備情報",
+            "url": "https://autorace.jp/news/2026/12/23/039151/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-23T18:39:48+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "rJ1Pv9vVN_I",
+            "title": "浜松オートレース中継 2026年12月23日 オートレース南国杯　最終日",
+            "url": "https://www.youtube.com/watch?v=rJ1Pv9vVN_I",
+            "categories": [],
+            "publishedAt": "2026-12-23T16:38:25+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039142",
+            "title": "ラ・ピスタ新橋 PRESENTS SG第41回スーパースター王座決定戦 展望",
+            "url": "https://autorace.jp/news/2026/12/23/039142/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039143",
+            "title": "ラ・ピスタ新橋 PRESENTS SG第41回スーパースター王座決定戦 注目選手",
+            "url": "https://autorace.jp/news/2026/12/23/039143/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039144",
+            "title": "スーパースターガールズ王座決定戦 出場選手",
+            "url": "https://autorace.jp/news/2026/12/23/039144/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039145",
+            "title": "ラ・ピスタ新橋 PRESENTS SG第41回スーパースター王座決定戦 勝ち上がり",
+            "url": "https://autorace.jp/news/2026/12/23/039145/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039146",
+            "title": "ラ・ピスタ新橋 PRESENTS SG第41回スーパースター王座決定戦 発売締切及び発走予定時刻表",
+            "url": "https://autorace.jp/news/2026/12/23/039146/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039147",
+            "title": "ラ・ピスタ新橋 PRESENTS SG第41回スーパースター王座決定戦 2026/12/27(日)～12/31(木)の特設サイトを公開しました。",
+            "url": "https://autorace.jp/news/2026/12/23/039147/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039148",
+            "title": "スーパースター王座決定戦とは？",
+            "url": "https://autorace.jp/news/2026/12/23/039148/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-23T16:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001015",
+            "title": "【オートレース】SGスーパースター王座決定戦PRで佐藤励選手来社「かなり底上げをしないと」",
+            "url": "https://www.nikkansports.com/public_race/news/202612230001015.html",
+            "categories": [],
+            "publishedAt": "2026-12-23T15:50:01+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "Od8nUHO9cKM",

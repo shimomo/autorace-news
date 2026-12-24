@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-25",
         "2026-12-24",
         "2026-12-23",
         "2026-12-22",
@@ -217,11 +218,15 @@
         "2024-11-17",
         "2024-07-14"
     ],
-    "checkedAt": "2026-12-25T02:46:12+09:00",
+    "checkedAt": "2026-12-25T07:57:18+09:00",
     "failures": [
         {
             "source": "isesaki",
-            "message": "GET https://www.isesaki-auto.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-22T17%3A46%3A11%2B00%3A00 returned HTTP 403."
+            "message": "GET https://www.isesaki-auto.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-22T22%3A57%3A17%2B00%3A00 failed: Idle timeout reached for \"https://www.isesaki-auto.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-22T22%3A57%3A17%2B00%3A00\"."
+        },
+        {
+            "source": "kawaguchi",
+            "message": "GET https://www.kawaguchiauto.jp/news/feed/ failed: Idle timeout reached for \"https://www.kawaguchiauto.jp/news/feed/\"."
         }
     ]
 }

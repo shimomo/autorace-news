@@ -2,6 +2,81 @@
     "date": "2026-12-24",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "loRsUJDEDxU",
+            "title": "今年50勝目！浅倉樹良が粘りの走りを見せイン差しを決めた#オートレース #autorace #伊勢崎オート #motorsport #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=loRsUJDEDxU",
+            "categories": [],
+            "publishedAt": "2026-12-24T19:00:05+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039157",
+            "title": "【本日緊急ライブ配信決定！】オッズパークライブ・ABEMA・DMMぱちタウンにて山陽ミッドナイトレースを生配信！",
+            "url": "https://autorace.jp/news/event/2026/12/24/039157/",
+            "categories": [
+                "イベント情報",
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-24T19:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039154",
+            "title": "【本日配信決定！】みんなオトもっちに太田真一元競輪選手が出演！山陽ミッドナイトレースにて特別ライブ配信を実施！",
+            "url": "https://autorace.jp/news/event/2026/12/24/039154/",
+            "categories": [
+                "イベント情報",
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-24T18:30:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039158",
+            "title": "ミッドナイトオートレース（山陽・12/24～12/26）【展望】をアップしました",
+            "url": "https://autorace.jp/news/2026/12/24/039158/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "山陽"
+            ],
+            "publishedAt": "2026-12-24T17:32:12+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "j4-eq4pZmqw",
+            "title": "伊勢崎オートレース中継 2026年12月24日 オフト伊勢崎杯　1日目",
+            "url": "https://www.youtube.com/watch?v=j4-eq4pZmqw",
+            "categories": [],
+            "publishedAt": "2026-12-24T17:14:51+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "wA1F-yOd4TQ",
+            "title": "【ガチ予想LIVE】みんなオトもっち by AUTORACE.JP投票 山陽オートレース ミッドナイトオートレース １日目",
+            "url": "https://www.youtube.com/watch?v=wA1F-yOd4TQ",
+            "categories": [],
+            "publishedAt": "2026-12-24T16:26:23+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4731",
+            "title": "１２月２４日　ミッドナイト出場選手コメント🎤",
+            "url": "https://sanyoauto.jp/topics/midnight-comment/202612244731.html",
+            "categories": [
+                "ミッドナイトオートレース選手コメント"
+            ],
+            "publishedAt": "2026-12-24T16:00:51+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039108",

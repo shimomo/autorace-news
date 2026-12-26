@@ -2,6 +2,136 @@
     "date": "2026-12-26",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039174",
+            "title": "【日刊提供】「胸を借りるつもりで」SS王座戦初出場の森下輝は全力投球／川口",
+            "url": "https://autorace.jp/news/2026/12/26/039174/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T20:30:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039173",
+            "title": "【日刊提供】マシン変更の佐藤摩弥はスタートに集中「目いっぱい切りたい」／川口",
+            "url": "https://autorace.jp/news/2026/12/26/039173/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T20:30:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039172",
+            "title": "【日刊提供】「あせらず頑張ります」ガールズ王座決定戦出場の小椋華恋は8代目女王目指す／川口",
+            "url": "https://autorace.jp/news/2026/12/26/039172/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T20:30:01+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039140",
+            "title": "【スポニチアネックス提供】新井日和　「そろそろ女王になりたい」　5度目の挑戦、満を持して",
+            "url": "https://autorace.jp/news/2026/12/26/039140/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T19:50:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039171",
+            "title": "【報知提供】SS初出場を1級ファーストイヤーで実現した森下輝「もう楽しみでしかありませ～ん」～川口SGスーパースター王座決定戦",
+            "url": "https://autorace.jp/news/2026/12/26/039171/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T19:50:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039163",
+            "title": "【スーパースター王座決定戦】前検入りの様子をお届け！『直撃！前検フラッシュインタビュー』オートレース公式YouTubeで公開中！",
+            "url": "https://autorace.jp/news/event/2026/12/26/039163/",
+            "categories": [
+                "イベント情報",
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-26T19:39:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039170",
+            "title": "1日目10R-12R 予想 スーパースターフェスタ2026（日刊スポーツ）",
+            "url": "https://autorace.jp/news/raceinfo/2026/12/26/039170/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T19:37:40+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "8jkFnsEP5uU",
+            "title": "【直撃！前検フラッシュインタビュー】SG第41回スーパースター王座決定戦 前検入りインタビュー！遂に始まる2026年頂上決戦！",
+            "url": "https://www.youtube.com/watch?v=8jkFnsEP5uU",
+            "categories": [],
+            "publishedAt": "2026-12-26T19:36:50+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001697",
+            "title": "【オートレース】佐藤摩弥はスタートに集中「目いっぱい切りたいです」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001697.html",
+            "categories": [],
+            "publishedAt": "2026-12-26T19:33:54+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001700",
+            "title": "【オートレース】37期唯一の出場の森下輝「胸を借りるつもりで全力で頑張ります」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001700.html",
+            "categories": [],
+            "publishedAt": "2026-12-26T19:33:24+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039168",
+            "title": "【日刊提供】前検日 フォトギャラリー（12月26日）",
+            "url": "https://autorace.jp/news/2026/12/26/039168/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-26T19:06:02+09:00"
+        },
+        {
             "source": "isesaki",
             "sourceName": "伊勢崎オートレース",
             "id": "7437",
@@ -75,7 +205,7 @@
                 "ネット投票お知らせ",
                 "pickup"
             ],
-            "publishedAt": "2026-12-26T10:00:00+09:00"
+            "publishedAt": "2026-12-26T10:00:01+09:00"
         },
         {
             "source": "autorace.jp",

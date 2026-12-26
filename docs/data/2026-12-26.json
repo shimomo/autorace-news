@@ -2,10 +2,37 @@
     "date": "2026-12-26",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039115",
+            "title": "AUTORACE.JP投票 「スーパースターフェスタ2026（SG第41回スーパースター王座決定戦）キャンペーン」",
+            "url": "https://autorace.jp/news/2026/12/26/039115/",
+            "categories": [
+                "キャンペーン情報",
+                "ニュース",
+                "ネット投票お知らせ",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-26T10:00:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039123",
+            "title": "変なホテル×オトもっち コラボルーム 無料宿泊プレゼントキャンペーン 第3弾",
+            "url": "https://autorace.jp/news/campaign/2026/12/26/039123/",
+            "categories": [
+                "キャンペーン情報",
+                "ニュース",
+                "pickup"
+            ],
+            "publishedAt": "2026-12-26T10:00:00+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "gp8uxzu-dFc",
-            "title": "【開幕直前】SG第41回スーパースター王座決定戦　頂上決戦の幕が上がる! #オートレース #autorace #川口オート #motorsport #モータースポーツ #shorts #スーパースター",
+            "title": "【開幕直前】SG第41回 #スーパースター王座決定戦 年末頂上決戦の幕が遂に上がる！ #オートレース #autorace #川口オート #スーパースターフェスタ #shorts",
             "url": "https://www.youtube.com/watch?v=gp8uxzu-dFc",
             "categories": [],
             "publishedAt": "2026-12-26T07:00:33+09:00"

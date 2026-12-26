@@ -2,6 +2,68 @@
     "date": "2026-12-26",
     "articles": [
         {
+            "source": "isesaki",
+            "sourceName": "伊勢崎オートレース",
+            "id": "7437",
+            "title": "オフト伊勢崎杯　優勝者は浅倉樹良 選手",
+            "url": "https://www.isesaki-auto.jp/7437/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-26T17:21:09+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "F886tsZhIRw",
+            "title": "伊勢崎オートレース中継 2026年12月26日 オフト伊勢崎杯　最終日",
+            "url": "https://www.youtube.com/watch?v=F886tsZhIRw",
+            "categories": [],
+            "publishedAt": "2026-12-26T17:12:54+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039167",
+            "title": "ミッドナイトオートレース（飯塚・12/27～12/31）【展望】をアップしました",
+            "url": "https://autorace.jp/news/raceinfo/2026/12/26/039167/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "飯塚"
+            ],
+            "publishedAt": "2026-12-26T15:35:31+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14053",
+            "title": "【スーパースターフェスタ2026】早朝前売発売所変更のお知らせ",
+            "url": "https://www.kawaguchiauto.jp/news/ssf2026-maeuri/",
+            "categories": [],
+            "publishedAt": "2026-12-26T12:56:45+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14050",
+            "title": "【スーパースターフェスタ2026】開場・開門・開始時刻のお知らせ",
+            "url": "https://www.kawaguchiauto.jp/news/ssf2026-kaimon/",
+            "categories": [],
+            "publishedAt": "2026-12-26T12:54:58+09:00"
+        },
+        {
+            "source": "sanyo",
+            "sourceName": "山陽オート",
+            "id": "4731",
+            "title": "１２月２６日　ミッドナイト出場選手コメント🎤",
+            "url": "https://sanyoauto.jp/topics/midnight-comment/202612264731.html",
+            "categories": [
+                "ミッドナイトオートレース選手コメント"
+            ],
+            "publishedAt": "2026-12-26T12:00:51+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039115",

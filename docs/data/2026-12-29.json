@@ -2,6 +2,46 @@
     "date": "2026-12-29",
     "articles": [
         {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "POVcGk5Ll4Y",
+            "title": "【SG3日目/ダイジェスト】SG第41回#スーパースター王座決定戦 (川口)（2026.12.29）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=POVcGk5Ll4Y",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:30:09+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039177",
+            "title": "スーパースターフェスタ2026 スーパースターシリーズ戦得点表（3日目）",
+            "url": "https://autorace.jp/news/2026/12/29/039177/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-29T18:18:13+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039176",
+            "title": "SG第41回スーパースター王座決定戦 スーパースタートライアル戦得点表（3日目）",
+            "url": "https://autorace.jp/news/2026/12/29/039176/",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-29T18:16:45+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "QxszlQCTC-M",
+            "title": "川口オートレース中継 2026年12月29日 ラ・ピスタ新橋presents スーパースターフェスタ２０２６　3日目",
+            "url": "https://www.youtube.com/watch?v=QxszlQCTC-M",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:13:50+09:00"
+        },
+        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039202",
@@ -12,6 +52,15 @@
                 "ファンクラブ"
             ],
             "publishedAt": "2026-12-29T10:00:00+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14079",
+            "title": "「報知新聞社杯ニューイヤーカップ」イベント情報、開門時刻、バス時刻表について",
+            "url": "https://www.kawaguchiauto.jp/news/newyearcup2027/",
+            "categories": [],
+            "publishedAt": "2026-12-29T09:00:00+09:00"
         },
         {
             "source": "youtube",

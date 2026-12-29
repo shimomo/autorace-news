@@ -222,15 +222,6 @@
         "2024-11-17",
         "2024-07-14"
     ],
-    "checkedAt": "2026-12-29T10:55:55+09:00",
-    "failures": [
-        {
-            "source": "isesaki",
-            "message": "GET https://www.isesaki-auto.jp/feed/ failed: Idle timeout reached for \"https://www.isesaki-auto.jp/feed/\"."
-        },
-        {
-            "source": "kawaguchi",
-            "message": "GET https://www.kawaguchiauto.jp/news/feed/ failed: Idle timeout reached for \"https://www.kawaguchiauto.jp/news/feed/\"."
-        }
-    ]
+    "checkedAt": "2026-12-29T18:38:58+09:00",
+    "failures": []
 }

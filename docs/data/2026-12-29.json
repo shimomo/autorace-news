@@ -2,6 +2,120 @@
     "date": "2026-12-29",
     "articles": [
         {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039211",
+            "title": "【日刊提供】金子大輔はファイナル戦進出へ前進／川口",
+            "url": "https://autorace.jp/news/2026/12/29/039211/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T21:20:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039210",
+            "title": "【日刊提供】佐藤貴也は攻撃力を発揮し上位を目指す／川口",
+            "url": "https://autorace.jp/news/2026/12/29/039210/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T21:20:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039209",
+            "title": "【日刊提供】青山周平は1枠からダッシュを決める／川口",
+            "url": "https://autorace.jp/news/2026/12/29/039209/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T21:20:01+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039205",
+            "title": "【日刊提供】3日目 フォトギャラリー（12月29日）",
+            "url": "https://autorace.jp/news/2026/12/29/039205/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T21:17:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002130",
+            "title": "【オートレース】佐藤貴也は展開向かず５着「試走は良かったが、レースは重かった」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002130.html",
+            "categories": [],
+            "publishedAt": "2026-12-29T20:32:57+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002152",
+            "title": "【オートレース】金子大輔がスタートの悩み解消「整備を手伝ってくれたみんなに感謝」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002152.html",
+            "categories": [],
+            "publishedAt": "2026-12-29T20:30:02+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002099",
+            "title": "【オートレース】青山周平が連勝もさらなる上積み求める「もう少しセッティング探って」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002099.html",
+            "categories": [],
+            "publishedAt": "2026-12-29T20:27:08+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039208",
+            "title": "【スポニチアネックス提供】青山周平が連勝　ただ、テクで寄り切った印象　エンジン向上急務",
+            "url": "https://autorace.jp/news/2026/12/29/039208/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T19:50:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039207",
+            "title": "【報知提供】腕で勝負する佐藤貴也が2度目のSG制覇へ整った！～川口・SGスーパースター王座決定戦",
+            "url": "https://autorace.jp/news/2026/12/29/039207/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-29T19:50:01+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "5D1s-9S8FYU",
+            "title": "SSトライアル戦 3日目ダイジェスト！決まるか？渾身の勝負駆け!! #オートレース #AUTORACE #スーパースター #SG #レースダイジェスト #motorsport  #shorts",
+            "url": "https://www.youtube.com/watch?v=5D1s-9S8FYU",
+            "categories": [],
+            "publishedAt": "2026-12-29T19:20:12+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "POVcGk5Ll4Y",
@@ -40,6 +154,19 @@
             "url": "https://www.youtube.com/watch?v=QxszlQCTC-M",
             "categories": [],
             "publishedAt": "2026-12-29T18:13:50+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039206",
+            "title": "2026年12月29日 飯塚ミッドナイト 整備情報",
+            "url": "https://autorace.jp/news/2026/12/29/039206/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-29T18:07:50+09:00"
         },
         {
             "source": "autorace.jp",

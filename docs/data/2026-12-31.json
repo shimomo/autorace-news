@@ -2,6 +2,117 @@
     "date": "2026-12-31",
     "articles": [
         {
+            "source": "hamamatsu",
+            "sourceName": "浜松オート",
+            "id": "5330",
+            "title": "浜松オート　【選手会キャメラ vol.9 浜松38期1級車検定試験】動画公開！🎥",
+            "url": "https://www.hamamatsuauto.jp/newsinfo/5330",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:50:51+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "5KzYREjMh9Y",
+            "title": "【優勝者インタビュー映像あり】【SSシリーズ優勝戦/ダイジェスト】SG第41回#スーパースター王座決定戦 (川口)（2026.12.31）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=5KzYREjMh9Y",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:30:24+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039223",
+            "title": "【報知提供】青山周平が7回目のスーパースター王座決定戦制す...SG優勝最多の23度目に更新「もう最高です」～川口SG",
+            "url": "https://autorace.jp/news/2026/12/31/039223/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T19:20:01+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039224",
+            "title": "【スポニチアネックス提供】黒川京介は2着　序盤は先頭奪うも...痛恨のタイヤ選択ミス",
+            "url": "https://autorace.jp/news/2026/12/31/039224/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T19:20:01+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "tF9t9SAtmMA",
+            "title": "【優出選手・優勝者インタビュー映像あり】【SG優勝戦/ダイジェスト】SG第41回#スーパースター王座決定戦 (川口)（2026.12.31）#オートレース #autorace",
+            "url": "https://www.youtube.com/watch?v=tF9t9SAtmMA",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:10:29+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039222",
+            "title": "2026年12月31日 飯塚ミッドナイト 整備情報",
+            "url": "https://autorace.jp/news/2026/12/31/039222/",
+            "categories": [
+                "ニュース",
+                "飯塚",
+                "飯塚 整備情報"
+            ],
+            "publishedAt": "2026-12-31T18:40:25+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "0_ZQ4Zgueew",
+            "title": "川口オートレース中継 2026年12月31日 ラ・ピスタ新橋presents スーパースターフェスタ２０２６　最終日",
+            "url": "https://www.youtube.com/watch?v=0_ZQ4Zgueew",
+            "categories": [],
+            "publishedAt": "2026-12-31T18:33:25+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "M6mVknqqup4",
+            "title": "【速報】SG第41回スーパースター王座決定戦 優勝は青山周平！#オートレース #AUTORACE #スーパースター #SG #速報 #motorsport  #shorts",
+            "url": "https://www.youtube.com/watch?v=M6mVknqqup4",
+            "categories": [],
+            "publishedAt": "2026-12-31T18:23:07+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "2n8yHkif0OM",
+            "title": "【ガチ予想LIVE】みんなオトもっち by AUTORACE.JP投票 SG第４１回スーパースター王座決定戦",
+            "url": "https://www.youtube.com/watch?v=2n8yHkif0OM",
+            "categories": [],
+            "publishedAt": "2026-12-31T18:17:16+09:00"
+        },
+        {
+            "source": "hamamatsu",
+            "sourceName": "浜松オート",
+            "id": "5228",
+            "title": "【本場開催のご案内】2027/1/1～3「第11回花の舞新酒杯」 開催情報(花の舞グッズ販売＆カレンダーサインサイン会参加選手情報追加）",
+            "url": "https://www.hamamatsuauto.jp/newsinfo/5228",
+            "categories": [],
+            "publishedAt": "2026-12-31T18:05:56+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "SYYNvBH-5Wc",
+            "title": "SGスーパースター王座決定戦いよいよファイナル！！激戦を勝ち上がった8選手！#オートレース #AUTORACE #スーパースター #SG #レースダイジェスト #motorsport  #shorts",
+            "url": "https://www.youtube.com/watch?v=SYYNvBH-5Wc",
+            "categories": [],
+            "publishedAt": "2026-12-31T07:17:18+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "MujGyV2lgao",

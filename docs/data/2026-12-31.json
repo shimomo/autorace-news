@@ -2,6 +2,103 @@
     "date": "2026-12-31",
     "articles": [
         {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14148",
+            "title": "SG第41回スーパースター王座決定戦 青山 周平選手(2026/12/31)",
+            "url": "https://www.kawaguchiauto.jp/interview/20261231-01/",
+            "categories": [
+                "選手インタビュー"
+            ],
+            "publishedAt": "2026-12-31T22:30:25+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039226",
+            "title": "SG第41回スーパースター王座決定戦の優勝戦速報をUPしました",
+            "url": "https://autorace.jp/news/2026/12/31/039226/",
+            "categories": [
+                "ニュース",
+                "ビックレース回顧",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T21:50:00+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039228",
+            "title": "【日刊提供】「喜べないけどやりきった」鈴木圭一郎は試走一番時計で26年3着締め／川口",
+            "url": "https://autorace.jp/news/2026/12/31/039228/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T21:00:03+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039227",
+            "title": "【日刊提供】雨タイヤで臨んだ黒川京介はかわされ2着「エンジン良かったけど選択ミス」／川口",
+            "url": "https://autorace.jp/news/2026/12/31/039227/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T21:00:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039229",
+            "title": "【日刊提供】「エンジン今節一番」青山周平が年間SG4勝目で23度目戴冠／川口",
+            "url": "https://autorace.jp/news/2026/12/31/039229/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T21:00:01+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039221",
+            "title": "【日刊提供】5日目 フォトギャラリー（12月31日）",
+            "url": "https://autorace.jp/news/2026/12/31/039221/",
+            "categories": [
+                "ニュース",
+                "レース情報",
+                "川口"
+            ],
+            "publishedAt": "2026-12-31T20:45:35+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14139",
+            "title": "スーパースターシリーズ戦 平尾昌晃杯 中山 光選手(2026/12/31)",
+            "url": "https://www.kawaguchiauto.jp/interview/20261231-02/",
+            "categories": [
+                "選手インタビュー"
+            ],
+            "publishedAt": "2026-12-31T20:04:59+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001918",
+            "title": "【オートレース】青山周平イヤーだ！　大会連覇で締めた26年は５つのSGで４度Ｖと圧倒／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001918.html",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:56:00+09:00"
+        },
+        {
             "source": "hamamatsu",
             "sourceName": "浜松オート",
             "id": "5330",
@@ -11,6 +108,33 @@
             "publishedAt": "2026-12-31T19:50:51+09:00"
         },
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001855",
+            "title": "【オートレース】節間売り上げは約32億2000万円で目標を大幅にクリア／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001855.html",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:44:11+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001806",
+            "title": "【オートレース】鈴木圭一郎は３着締め「決して喜べないけど、やりきったとは思える」／川口SG",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001806.html",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:42:52+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001813",
+            "title": "【オートレース】黒川京介は先頭に立つも初制覇ならず２着「自分の選択ミスです」／川口",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001813.html",
+            "categories": [],
+            "publishedAt": "2026-12-31T19:41:32+09:00"
+        },
+        {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
             "id": "5KzYREjMh9Y",
@@ -18,6 +142,18 @@
             "url": "https://www.youtube.com/watch?v=5KzYREjMh9Y",
             "categories": [],
             "publishedAt": "2026-12-31T19:30:24+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039225",
+            "title": "青山周平選手(伊勢崎:３１期)がSG優勝に関する3つの歴代最多記録を更新！",
+            "url": "https://autorace.jp/news/2026/12/31/039225/",
+            "categories": [
+                "ニュース",
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-31T19:30:00+09:00"
         },
         {
             "source": "autorace.jp",

@@ -40,15 +40,6 @@
             "publishedAt": "2027-01-01T10:45:58+09:00"
         },
         {
-            "source": "kawaguchi",
-            "sourceName": "川口オートレース",
-            "id": "1672",
-            "title": "今月のお客様サービス実施日について",
-            "url": "https://www.kawaguchiauto.jp/news/fanservice/",
-            "categories": [],
-            "publishedAt": "2027-01-01T10:41:02+09:00"
-        },
-        {
             "source": "autorace.jp",
             "sourceName": "AUTORACE.JP",
             "id": "039195",
@@ -61,6 +52,15 @@
                 "pickup"
             ],
             "publishedAt": "2027-01-01T10:00:00+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "1672",
+            "title": "今月のお客様サービス実施日について",
+            "url": "https://www.kawaguchiauto.jp/news/fanservice/",
+            "categories": [],
+            "publishedAt": "2027-01-01T07:32:00+09:00"
         },
         {
             "source": "youtube",

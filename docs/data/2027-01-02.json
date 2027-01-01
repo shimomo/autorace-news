@@ -1,0 +1,23 @@
+{
+    "date": "2027-01-02",
+    "articles": [
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "14079",
+            "title": "「報知新聞社杯ニューイヤーカップ」イベント情報、開門時刻、バス時刻表について",
+            "url": "https://www.kawaguchiauto.jp/news/newyearcup2027/",
+            "categories": [],
+            "publishedAt": "2027-01-02T07:32:25+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Zxeu3xDBVx4",
+            "title": "【AUTORACE Top Moments 2026 ①】佐藤励 SGオールスター・オートレース連覇！ #オートレース #AUTORACE #topmoments #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=Zxeu3xDBVx4",
+            "categories": [],
+            "publishedAt": "2027-01-02T07:00:26+09:00"
+        }
+    ]
+}

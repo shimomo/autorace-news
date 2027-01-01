@@ -4,6 +4,49 @@
         {
             "source": "youtube",
             "sourceName": "オートレース公式 YouTube",
+            "id": "AOR0EeSZrSE",
+            "title": "浜松オートレース中継 2027年1月1日 第11回花の舞新酒杯　1日目",
+            "url": "https://www.youtube.com/watch?v=AOR0EeSZrSE",
+            "categories": [],
+            "publishedAt": "2027-01-01T16:52:22+09:00"
+        },
+        {
+            "source": "isesaki",
+            "sourceName": "伊勢崎オートレース",
+            "id": "7434",
+            "title": "ニューイヤートライチャレンジ・Gamboo杯ＧⅠ開場50周年記念シルクカップ　イベント情報について",
+            "url": "https://www.isesaki-auto.jp/7434/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2027-01-01T10:45:58+09:00"
+        },
+        {
+            "source": "kawaguchi",
+            "sourceName": "川口オートレース",
+            "id": "1672",
+            "title": "今月のお客様サービス実施日について",
+            "url": "https://www.kawaguchiauto.jp/news/fanservice/",
+            "categories": [],
+            "publishedAt": "2027-01-01T10:41:02+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039195",
+            "title": "新年もハッピーに！2027年お年玉キャンペーン 2027年1月1日(金)～31日(日)",
+            "url": "https://autorace.jp/news/campaign/2027/01/01/039195/",
+            "categories": [
+                "キャンペーン情報",
+                "ニュース",
+                "ネット投票お知らせ",
+                "pickup"
+            ],
+            "publishedAt": "2027-01-01T10:00:00+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
             "id": "LKF4Ssn_Ns8",
             "title": "【After the Final】青山周平 SG第41回 #スーパースター王座決定戦 堂々制覇！歓喜の裏側 #オートレース  #AUTORACE #SG#青山周平 #shorts",
             "url": "https://www.youtube.com/watch?v=LKF4Ssn_Ns8",

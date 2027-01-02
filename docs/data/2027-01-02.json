@@ -2,6 +2,42 @@
     "date": "2027-01-02",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001580",
+            "title": "【オートレース】上原大輝が１級車初戦で圧勝「エンジンもタイヤも最高です！」／川口",
+            "url": "https://www.nikkansports.com/public_race/news/202701020001580.html",
+            "categories": [],
+            "publishedAt": "2027-01-02T19:38:06+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "AAPCrSUyEs0",
+            "title": "【熱戦の舞台裏】SG第41回スーパースター王座決定戦 実況の裏側！ #オートレース #AUTORACE #スーパースター王座決定戦 #堂前英男 #実況 #舞台裏 #モータースポーツ #shorts",
+            "url": "https://www.youtube.com/watch?v=AAPCrSUyEs0",
+            "categories": [],
+            "publishedAt": "2027-01-02T19:00:26+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "Uvy-zgNpNLY",
+            "title": "川口オートレース中継 2027年1月2日 報知新聞社杯ニューイヤーカップ　1日目",
+            "url": "https://www.youtube.com/watch?v=Uvy-zgNpNLY",
+            "categories": [],
+            "publishedAt": "2027-01-02T17:13:20+09:00"
+        },
+        {
+            "source": "youtube",
+            "sourceName": "オートレース公式 YouTube",
+            "id": "AGQ6urdERWI",
+            "title": "浜松オートレース中継 2027年1月2日 第11回花の舞新酒杯　2日目",
+            "url": "https://www.youtube.com/watch?v=AGQ6urdERWI",
+            "categories": [],
+            "publishedAt": "2027-01-02T16:59:53+09:00"
+        },
+        {
             "source": "hamamatsu",
             "sourceName": "浜松オート",
             "id": "4711",

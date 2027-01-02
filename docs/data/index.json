@@ -226,11 +226,6 @@
         "2024-11-17",
         "2024-07-14"
     ],
-    "checkedAt": "2027-01-02T15:20:14+09:00",
-    "failures": [
-        {
-            "source": "youtube",
-            "message": "GET https://www.youtube.com/feeds/videos.xml?channel_id=UCJAPqcMNYk3HMknRuPMNvKA returned HTTP 503."
-        }
-    ]
+    "checkedAt": "2027-01-02T23:29:50+09:00",
+    "failures": []
 }

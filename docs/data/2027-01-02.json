@@ -2,6 +2,27 @@
     "date": "2027-01-02",
     "articles": [
         {
+            "source": "hamamatsu",
+            "sourceName": "浜松オート",
+            "id": "4711",
+            "title": "【本場開催のご案内】1/21～23「第8回トゥー・ワン プロモーション杯」イベント情報",
+            "url": "https://www.hamamatsuauto.jp/newsinfo/4711",
+            "categories": [],
+            "publishedAt": "2027-01-02T14:30:48+09:00"
+        },
+        {
+            "source": "autorace.jp",
+            "sourceName": "AUTORACE.JP",
+            "id": "039150",
+            "title": "【ハリーホークがやってくる！】福岡ソフトバンクホークス杯～新春特選レース～開催！（1/4～6）",
+            "url": "https://autorace.jp/news/event/2027/01/02/039150/",
+            "categories": [
+                "イベント情報",
+                "ニュース"
+            ],
+            "publishedAt": "2027-01-02T13:35:00+09:00"
+        },
+        {
             "source": "kawaguchi",
             "sourceName": "川口オートレース",
             "id": "14079",
